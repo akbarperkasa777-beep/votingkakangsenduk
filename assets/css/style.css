@@ -1,0 +1,19 @@
+:root{--navy:#101c35;--blue:#1e3a66;--gold:#d9b66d;--cream:#f7f5ef;--ink:#17233b}
+*{box-sizing:border-box}body{background:var(--cream);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.site-nav{background:rgba(16,28,53,.97);box-shadow:0 8px 24px #101c3520}.navbar-brand{letter-spacing:.2px}.brand-mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--gold);color:var(--navy);font-size:13px;margin-right:7px}
+.btn-gold{background:var(--gold);color:var(--navy);font-weight:700;border:0}.btn-gold:hover{background:#caa45a;color:var(--navy)}
+.hero{background:linear-gradient(115deg,#101c35f5,#1e3a66df),url('../img/ponorogo-pattern.svg') center/cover;color:#fff;padding:88px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff25;border-radius:50%;right:-80px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
+.hero-content{position:relative;z-index:1;max-width:720px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:.75rem;font-weight:800}
+.hero h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,4.7rem);line-height:1.05;margin:15px 0}.hero p{color:#e2e7f0;max-width:610px;font-size:1.05rem}
+.section-space{padding:64px 0}.section-kicker{color:#9a783b;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.72rem}.section-title{font-family:Georgia,serif;font-weight:700;color:var(--navy)}
+.panel,.candidate-card,.stat-card{background:#fff;border:1px solid #e9e6dd;border-radius:18px;box-shadow:0 12px 32px #17233b0a}
+.candidate-card{overflow:hidden;transition:.2s;height:100%}.candidate-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px #17233b18}
+.candidate-photo{width:100%;height:260px;object-fit:cover;background:#e9edf4}.candidate-placeholder{height:260px;display:grid;place-items:center;background:linear-gradient(135deg,#dce5f1,#f2ead9);font-size:4rem;color:#61718b}
+.card-body{padding:20px}.tag-category{background:#f4ead5;color:#795b25;border-radius:30px;padding:5px 11px;font-size:.72rem;font-weight:800}
+.stat-card{padding:22px}.stat-icon{width:45px;height:45px;border-radius:14px;display:grid;place-items:center;background:#f5ecd9;color:#89672d;font-size:1.25rem}
+.site-footer{background:var(--navy);color:white}.form-shell{max-width:520px;margin:55px auto;padding:32px}.form-control,.form-select{padding:.75rem .9rem;border-radius:11px;border-color:#dfe3ea}.form-control:focus,.form-select:focus{border-color:#b99a5d;box-shadow:0 0 0 .2rem #d9b66d30}
+.table thead th{background:#f3f0e8;color:#44516a;font-size:.8rem;text-transform:uppercase;letter-spacing:.5px}.podium-card{border-radius:18px;padding:22px;text-align:center;background:#fff;border:1px solid #eee8dc}.podium-rank{font-family:Georgia,serif;font-size:2.2rem;color:#b38c45}
+.admin-sidebar{background:var(--navy);border-radius:18px;padding:16px}.admin-sidebar a{display:block;color:#dce3f1;text-decoration:none;padding:10px 12px;border-radius:10px}.admin-sidebar a:hover{background:#ffffff15;color:#fff}
+.detail-photo{width:100%;max-height:480px;object-fit:cover;border-radius:18px}.muted{color:#718096}
+@media(max-width:767px){.hero{padding:65px 0}.section-space{padding:45px 0}.candidate-photo,.candidate-placeholder{height:230px}.form-shell{margin:25px 12px;padding:23px}}
